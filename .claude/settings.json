@@ -17,6 +17,9 @@
     },
     "planning-with-files": {
       "source": { "source": "github", "repo": "OthmanAdi/planning-with-files" }
+    },
+    "hallmark": {
+      "source": { "source": "github", "repo": "Nutlope/hallmark" }
     }
   },
   "enabledPlugins": {
@@ -28,6 +31,7 @@
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
     "taste-skill@taste-skill": true,
     "humanizer@humanizer": true,
-    "planning-with-files@planning-with-files": true
+    "planning-with-files@planning-with-files": true,
+    "hallmark@hallmark": true
   }
 }
