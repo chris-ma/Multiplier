@@ -9,8 +9,8 @@
     "ui-ux-pro-max-skill": {
       "source": { "source": "github", "repo": "nextlevelbuilder/ui-ux-pro-max-skill" }
     },
-    "taste-skill": {
-      "source": { "source": "github", "repo": "Leonxlnx/taste-skill" }
+    "impeccable": {
+      "source": { "source": "github", "repo": "pbakaus/impeccable" }
     },
     "humanizer": {
       "source": { "source": "github", "repo": "blader/humanizer" }
@@ -32,7 +32,7 @@
     "superpowers@claude-plugins-official": true,
     "mattpocock-skills@claude-plugins-official": true,
     "ui-ux-pro-max@ui-ux-pro-max-skill": true,
-    "taste-skill@taste-skill": true,
+    "impeccable@impeccable": true,
     "humanizer@humanizer": true,
     "planning-with-files@planning-with-files": true,
     "hallmark@hallmark": true,
